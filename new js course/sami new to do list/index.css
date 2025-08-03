@@ -1,0 +1,79 @@
+.creatediv{
+   border: 1px solid black;
+   display: grid;
+   max-width: 300px;
+   max-height: 300px;
+   height: 300px;
+   grid-template-rows: 30px 1fr 50px ;
+   border-radius: 10px; 
+   margin: 10px;
+   padding: 5px;
+   overflow: hidden;
+   
+   
+
+
+}
+
+.biggest{
+    display: flex;
+    flex-direction: row;
+    flex:0 0 auto;
+}
+
+
+.upper{
+    display:grid;
+    grid-template-columns:200px 1fr 150px 100px ;
+    border-radius: 5px;
+    height: 50px;
+    width: 100%;
+   
+    
+}
+.container{
+    /* border: 1px solid black; */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    flex: 1;
+    justify-content: start;
+     
+}
+.added{
+    display: inline-block;
+    width: 265px;
+}
+.name{
+   
+    height: 20px;
+    border-bottom: 1px solid rgb(204, 197, 197);
+    display: flex;
+    justify-content: center;
+}
+.description{
+     border-bottom: 1px solid rgb(204, 197, 197);
+     padding-left: 5px;
+     word-break: break-all;
+     overflow: hidden;
+     
+}
+.duedate{ 
+    display: flex;
+    justify-content: center;
+    height: 20px;
+
+}
+.delete{
+    height: 20px;
+}
+.lastone{
+  
+    display: flex;
+    flex-direction: column;
+    grid-template-rows: 20px 20px;
+    justify-content: center;
+    
+    
+   
+    
+}

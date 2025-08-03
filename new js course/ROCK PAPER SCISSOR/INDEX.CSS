@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.rock{
+    height:100px;
+    width: 100px;
+    border-radius: 50px;
+    border: 1px solid black;
+}
+.paper{
+    height:100px;
+    width: 100px;
+    border-radius: 50px;
+    border: 1px solid black;
+}
+.scissor{
+    height:100px;
+    width: 100px;
+    border-radius: 50px;
+    border: 1px solid black;
+}
+.reset{
+    height:100px;
+    width: 100px;
+    border-radius: 50px;
+    border: 1px solid black;
+
+}
+.result{
+    font-weight: bold;
+    font-size: 18px;
+}
+.dis{
+    font-weight: bold;
+    font-size: 18px;
+}
+.both{
+    font-weight: bold;
+    font-size: 18px;
+}
+img{
+    height: 50px;
+    margin:0px;
+}
